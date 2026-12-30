@@ -35,3 +35,10 @@ The default `python train.py` runs a 36-row synthetic smoke test (`.example` URL
 
 - `GET /health` — API and model load status
 - `POST /predict` — JSON body `{"url": "https://example.com"}`
+## Live Backend API
+
+- Base URL: https://ai-phishing-detection-alert-system.onrender.com
+- Health check: https://ai-phishing-detection-alert-system.onrender.com/health
+- Interactive docs: https://ai-phishing-detection-alert-system.onrender.com/docs
+
+*Note: Hosted on Render Free tier; idle instances spin down and can delay requests by 50 seconds or more.*

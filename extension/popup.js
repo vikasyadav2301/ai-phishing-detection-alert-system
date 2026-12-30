@@ -1,4 +1,4 @@
-const DEFAULT_API_BASE = "http://127.0.0.1:8000";
+const DEFAULT_API_BASE = "https://ai-phishing-detection-alert-system.onrender.com";
 
 const urlInput = document.getElementById("urlInput");
 const scanBtn = document.getElementById("scanBtn");

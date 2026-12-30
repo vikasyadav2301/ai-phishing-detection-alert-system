@@ -7,10 +7,7 @@
     "128": "icon128.png"
   },
   "permissions": ["tabs", "storage"],
-  "host_permissions": [
-    "http://127.0.0.1:8000/*",
-    "https://*.onrender.com/*"
-  ],
+  "host_permissions": ["https://ai-phishing-detection-alert-system.onrender.com/*"],
   "background": {
     "service_worker": "background.js"
   },

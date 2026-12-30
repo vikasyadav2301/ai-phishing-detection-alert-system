@@ -1,4 +1,4 @@
-const DEFAULT_API_BASE = "http://127.0.0.1:8000";
+const DEFAULT_API_BASE = "https://ai-phishing-detection-alert-system.onrender.com";
 
 async function getApiBaseUrl() {
   const data = await chrome.storage.local.get(["apiBaseUrl"]);
