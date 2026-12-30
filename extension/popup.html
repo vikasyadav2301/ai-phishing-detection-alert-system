@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Phishing Detector</title>
+  <style>
+    body {
+      width: 320px;
+      margin: 0;
+      padding: 14px;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      font-size: 13px;
+    }
+    h1 { font-size: 15px; margin: 0 0 10px; }
+    label { display: block; color: #94a3b8; margin: 10px 0 4px; font-size: 11px; }
+    input {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 7px 8px;
+      border-radius: 6px;
+      border: 1px solid #334155;
+      background: #1e293b;
+      color: #f8fafc;
+      font-size: 12px;
+    }
+    button {
+      margin-top: 8px;
+      width: 100%;
+      padding: 8px;
+      border: none;
+      border-radius: 6px;
+      background: #2563eb;
+      color: #ffffff;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button:hover { background: #1d4ed8; }
+    .secondary { background: #334155; margin-top: 6px; }
+    .card {
+      margin-top: 12px;
+      padding: 10px;
+      border-radius: 6px;
+      background: #1e293b;
+      border-left: 4px solid #475569;
+    }
+    .safe { border-left-color: #22c55e; }
+    .suspicious { border-left-color: #f59e0b; }
+    .phishing { border-left-color: #ef4444; }
+    ul { margin: 6px 0 0; padding-left: 16px; color: #cbd5e1; }
+    .muted { color: #94a3b8; font-size: 11px; word-break: break-all; }
+  </style>
+</head>
+<body>
+  <h1>AI Phishing Detector</h1>
+  <label for="urlInput">URL to scan</label>
+  <input id="urlInput" type="text" placeholder="https://example.com" />
+  <button id="scanBtn">Scan URL</button>
+  <div id="resultCard" class="card muted">No scan yet.</div>
+  <label for="apiInput">Backend API URL</label>
+  <input id="apiInput" type="text" placeholder="http://127.0.0.1:8000" />
+  <button id="saveApiBtn" class="secondary">Save API URL</button>
+  <script src="popup.js"></script>
+</body>
+</html>
